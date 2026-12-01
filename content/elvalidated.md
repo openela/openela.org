@@ -5,7 +5,7 @@ type: "elvalidated"
 ---
 
 Powered by the OpenELA community, ELValidated is the cross-distro framework that proves your apps work—everywhere Enterprise Linux runs.  
-[**Validate Your Software Today**](https://github.com/openela/ELValidated)
+[**Validate Your Software Today**](https://github.com/openela/Compatibility)
 
 ## What Is ELValidated?
 
@@ -66,7 +66,7 @@ Shipping same application compatible with all of your target distributions, mini
 
 ELValidated ensures your software works everywhere Enterprise Linux runs.
 
-1. [Download ELValidated](https://github.com/openela/ELValidated)
+1. [Download ELValidated](https://github.com/openela/Compatibility)
 2. Run your first scan in minutes
 3. Get a clear report
 
