@@ -27,7 +27,7 @@ By welcoming other organizations and community members to join and contribute ac
 
 For more information about and to get involved with OpenELA, please visit www.OpenELA.org/join. 
 
-___This news release is also available in the newsrooms at <a target="_blank" href="https://ciq.com/press-release/ciq-oracle-and-suse-create-open-enterprise-linux-association-for-a-collaborative-and-open-future/">CIQ</a>, <a target="_blank" href="https://www.oracle.com/news/announcement/ciq-oracle-and-suse-create-open-enterprise-linux-association-for-a-collaborative-and-open-future-2023-08-10/">Oracle</a>, and <a target="_blank" href="https://www.suse.com/news/OpenELA-for-a-Collaborative-and-Open-Future">SUSE</a>.___
+___This news release is also available in the newsrooms at <a target="_blank" href="https://ciq.com/press-release/ciq-oracle-and-suse-create-open-enterprise-linux-association-for-a-collaborative-and-open-future/">CIQ</a>, <a target="_blank" href="https://web.archive.org/web/20230816014853/https://www.oracle.com/news/announcement/ciq-oracle-and-suse-create-open-enterprise-linux-association-for-a-collaborative-and-open-future-2023-08-10/">Oracle</a>, and <a target="_blank" href="https://www.suse.com/news/OpenELA-for-a-Collaborative-and-Open-Future">SUSE</a>.___
 
 ---
 ### About CIQ
